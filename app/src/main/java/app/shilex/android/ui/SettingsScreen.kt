@@ -216,7 +216,10 @@ fun SettingsScreen(assistant: AssistantViewModel) {
         PassSection(assistant)
 
         Section("About") {
-            InfoRow(Branding.ASSISTANT_NAME, "Version ${versionName(context)}")
+            InfoRow(
+                Branding.ASSISTANT_NAME,
+                "Version ${versionName(context)} · Created by ${Branding.CREATOR_NAME} · @${Branding.CREATOR_HANDLE}"
+            )
         }
         SupportSection()
         Spacer(Modifier.height(8.dp))

@@ -16,21 +16,21 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 private val Dark = darkColorScheme(
-    primary = Color(0xFF4CD3EE),
+    primary = Color(0xFF00E5FF),
     onPrimary = Color(0xFF00222B),
     primaryContainer = Color(0xFF0D3440),
     onPrimaryContainer = Color(0xFFB8EEFA),
     secondary = Color(0xFF9DB0C8),
     tertiary = Color(0xFFFFB454),
-    background = Color(0xFF0A0E15),
+    background = Color(0xFF050A12),
     onBackground = Color(0xFFE7ECF3),
-    surface = Color(0xFF0A0E15),
+    surface = Color(0xFF050A12),
     onSurface = Color(0xFFE7ECF3),
-    surfaceVariant = Color(0xFF151C28),
+    surfaceVariant = Color(0xFF0B1724),
     onSurfaceVariant = Color(0xFF8E9AAE),
     surfaceContainer = Color(0xFF111723),
     outline = Color(0xFF2A3445),
-    outlineVariant = Color(0xFF1F2836),
+    outlineVariant = Color(0xFF123044),
     error = Color(0xFFFF8A80),
 )
 
